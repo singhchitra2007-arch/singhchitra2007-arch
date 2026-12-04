@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Chitra Singh!
 
-<!--
-**singhchitra2007-arch/singhchitra2007-arch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science Student
 
-Here are some ideas to get you started:
+## Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Skill | Level |
+|---|---|
+|C++ & JAVA | Beginner|
+| Python | Beginner |
+| Linux | Beginner |
+| Git & GitHub | Beginner |
+| HTML & CSS | Beginner |
+
+## Projects
+
+- DeveloperPortfolio
+  - Linux and Shell Scripting
+  - GitHub API Integration
+
+## Connect
+
+- GitHub: https://github.com/singhchitra2007-arch
+- LinkedIn: https://www.linkedin.com/in/chitra-singh-8779b6430?utm_source=share_via&utm_content=profile&utm_medium=member_android
